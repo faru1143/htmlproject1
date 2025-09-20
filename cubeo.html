@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+<style>
+    .head {
+        display: flex;
+        padding-bottom: 15px;
+    }
+
+    .main {
+
+        background-color: rgb(200, 209, 218);
+        height: 150vh;
+        width: 80%;
+        margin-left: 175px;
+        border-radius: 20px;
+
+    }
+
+    .nav-1 {
+        display: flex;
+        gap: 5px;
+        background-color: white;
+        width: 50%;
+        justify-content: center;
+        padding-top: 12px;
+        border-bottom-right-radius: 12px;
+        border-top-left-radius: 12px;
+        align-items: center;
+    }
+ .nav-1 i{
+    background: blue;
+    border-radius: 30px;
+    color: white;
+    font-size: 18px;
+ }
+
+    .nav-2 {
+        display: flex;
+        gap: 120px;
+        background-color: white;
+        margin-left: 20px;
+        border-bottom-right-radius: 12px;
+        border-bottom-left-radius: 12px;
+        width: 70%;
+        justify-content: center;
+        align-items: center;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    .nav-2 h4{
+        margin-left: 50px;
+    }
+    .nav-2 i{
+        margin-left: -20px;
+    }
+
+    .nav-3 {
+        display: flex;
+        padding-top: 19px;
+        padding-left: 30px;
+        width: 6%;
+        margin-left: 15px;
+        background-color: white;
+        justify-content: center;
+        align-items: center;
+        padding-right: 20px;
+    }
+
+    .nav-4 {
+        display: flex;
+
+        margin-left: 5px;
+        background-color: white;
+        width: 60%;
+        justify-content: center;
+        align-items: center;
+
+    }
+
+    button {
+        background-color: blue;
+    }
+
+    body {
+        background: linear-gradient(to bottom, RGB(66, 70, 196), RGB(242, 192, 173));
+        background-repeat: no-repeat;
+        height: 200vh;
+    }
+
+    .head {
+        justify-content: center;
+        gap: 15px;
+        color: azure;
+    }
+
+    .head i {
+        margin-top: 12px;
+        font-size: 58px;
+
+    }
+
+    .nav-gap {
+        display: flex;
+        gap: 20px;
+        margin-left: 230px;
+    }
+
+    .nav {
+        display: flex;
+    }
+
+    .second {
+        background: linear-gradient(to bottom, RGB(66, 70, 196), RGB(242, 192, 173));
+        height: 90vh;
+        margin-top: 10px;
+    }
+
+    .sp-f-ic {
+        background: linear-gradient(to bottom, RGB(66, 70, 196), RGB(242, 192, 173));
+        width: 5%;
+        border-radius: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 8vh;
+        margin-left: 560px;
+
+    }
+
+
+
+    .second-fi {
+
+        padding-top: 40px;
+        text-align: center;
+        align-items: center;
+
+    }
+
+    .sp-s-ic i {
+        background: linear-gradient(to bottom, RGB(66, 70, 196), RGB(242, 192, 173));
+        width: 140%;
+        border-radius: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 8vh;
+        color: aqua;
+        margin-right: 20px;
+        margin-top: 15px;
+    }
+
+    .second-s {
+        margin-left: 80px;
+        display: flex;
+        gap: 550px;
+    }
+
+    .sp-t-ic {
+        background: linear-gradient(to bottom, RGB(66, 70, 196), RGB(242, 192, 173));
+        width: 29%;
+        border-radius: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 8vh;
+        color: rgb(83, 6, 6);
+        margin-top: 20px;
+
+    }
+
+    .sleft {
+        display: flex;
+
+    }
+
+    .sleftb {
+        margin-left: 20px;
+    }
+
+    .second-2 {
+        display: flex;
+    }
+
+    .seo {
+        margin-left: 20px;
+    }
+
+    .topl img {
+        width: 50%;
+        border-radius: 50%;
+        height: 8vh;
+        margin-left: 20px;
+        margin-top: 10px;
+    }
+
+    .td {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 65px;
+    }
+
+    .topl {
+        background: linear-gradient(to bottom, RGB(66, 70, 196), RGB(242, 192, 173));
+        width: 18%;
+        display: flex;
+        border-radius: 50px;
+        height: 12vh;
+        margin-left: 20px;
+
+
+    }
+
+    .topr {
+        background: linear-gradient(to bottom, RGB(66, 70, 196), RGB(242, 192, 173));
+        width: 14%;
+        display: flex;
+        border-radius: 50px;
+        height: 12vh;
+        padding-left: 40px;
+        padding-top: 10px;
+
+    }
+
+    .topr img {
+        width: 100%;
+        border-radius: 50%;
+        height: 8vh;
+
+    }
+
+    .third {
+        display: flex;
+        align-items: center;
+        padding-top: 40px;
+        margin-left: 130px;
+        gap: 20px;
+        padding-bottom: 40px;
+    }
+
+    .tf {
+        border: 1px;
+        background-color: white;
+
+    }
+
+    .tf i {
+        background: rgb(82, 82, 212);
+        width: 20%;
+        border-radius: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 8vh;
+        color: white;
+    }
+
+    .ts {
+        border: 1px;
+        background-color: white;
+    }
+
+    .ts i {
+        background: rgb(107, 107, 230);
+        width: 20%;
+        border-radius: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 8vh;
+        color: white;
+
+    }
+
+    .tt {
+        border: 1px;
+        background-color: white;
+    }
+
+    .tt i {
+        background: rgb(89, 89, 230);
+        width: 20%;
+        border-radius: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 8vh;
+        color: white;
+    }
+
+    .tfa {
+        margin-left: 10px;
+        margin-top: 7px;
+        margin-right: 10px;
+    }
+
+    .tsa {
+        margin-left: 10px;
+        margin-top: 7px;
+        margin-right: 10px;
+    }
+
+    .tta {
+        margin-left: 10px;
+        margin-top: 7px;
+        margin-right: 10px;
+    }
+    .fourth{
+        background-color: aliceblue;
+    height: 50vh;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+  padding-top: 80px;
+ border-bottom-left-radius: 20px;
+ border-bottom-right-radius: 20px;
+
+padding-top: 20px;
+
+margin-top: -7px;
+
+    }
+    .lfi img{
+       border-radius: 50%;
+
+margin-left: 50px;
+width: 8%;
+height: 15vh;
+position: absolute;
+margin-top: 100px;
+margin-left: 150px;
+z-index: 2;
+
+    }
+    .lsi img{
+       width: 50%;
+
+border-top-left-radius: 20px;
+border-top-right-radius: 20px;
+height: 40vh;
+position: relative;
+margin-left: 200px;
+
+    }
+    .l1{
+         background-color: white;
+    height: 5vh;
+    border-radius: 50px;
+  justify-content: center;
+   font-size: 14px;
+    }
+    .l2{
+         background-color:rgb(221, 233, 233);
+    height: 9vh;
+   
+  justify-content: center;
+  width: 100%;
+font-size: 12px;
+  padding-top: 2px;
+  padding-left: 10px;
+  margin-top: 10px;
+  margin-left: -5px;
+align-items: center;
+   border-top-left-radius: 20px;
+border-top-right-radius: 20px;
+border-bottom-left-radius: 20px;
+border-bottom-right-radius: 20px;
+    }
+    .l3{
+       background-color: white;
+    height: 5vh;
+    border-radius: 50px;
+  justify-content: center;
+   font-size: 14px;
+    }
+    .l4{
+        background-color: white;
+    height: 5vh;
+    border-radius: 50px;
+  justify-content: center;
+   font-size: 14px;
+    }
+    .l5{
+        background-color: white;
+    height: 5vh;
+    border-radius: 50px;
+  justify-content: center;
+   font-size: 14px;
+    }
+    .fourth i{
+         background: linear-gradient(to bottom,RGB(66, 70, 196), RGB(242, 192, 173));
+                border-radius: 50px;
+                color: aliceblue;
+                width: 50px;
+
+    }
+    .lf{
+         margin-left: 90px;
+    margin-top: 5px;
+}
+.ls{
+    margin-top: 50px;
+    margin-right: 100px;
+}
+    
+</style>
+
+<body>
+    <div class="head">
+        <i class="bi bi-unity"></i>
+        <h1>CUBEO</h1>
+
+    </div>
+    <div class="main">
+        <div class="nav">
+            <div class="nav-1">
+                <i class="bi bi-facebook"></i>
+                <i class="bi bi-whatsapp"></i>
+                <i class="bi bi-twitter"></i>
+
+            </div>
+            <div class="nav-2">
+                <h4> <i class="bi bi-unity"></i> cubeo</h4>
+
+
+                <div class="nav-gap">
+                    <h5>HOME</h5>
+                    <h5>ABOUT</h5>
+                    <h5>SERVICES</h5>
+                    <h5>NEWS</h5>
+                    <h5>CONTACT</h5>
+                </div>
+
+
+            </div>
+            <div class="nav-3">
+                <i class="bi bi-cart4"></i>
+            </div>
+            <div class="nav-4">
+                <button>
+                    <h6> <i class="bi bi-telephone-fill"></i>
+                        +98 2536 2536</h6>
+                </button>
+
+
+
+            </div>
+
+        </div>
+        <div class="second">
+            <div class="second-fi">
+                <div class="sp-f-ic">
+                    <i class="bi bi-arrow-up-circle-fill"></i>
+                </div>
+                <h3>UI/UX</h3>
+                <P>Design with purpose</P>
+            </div>
+            <div class="second-s">
+                <div class="sleft">
+                    <div class="sp-s-ic">
+                        <i class="bi bi-box"></i>
+                    </div>
+                    <div class="sleftb">
+                        <h3>CODE</h3>
+                        <p>Code,Test,Repeat</p>
+                    </div>
+                </div>
+
+                <div class="second-2">
+                    <div class="sp-t-ic">
+                        <i class="bi bi-airplane-engines-fill"></i>
+
+                    </div>
+                    <div class="seo">
+                        <h3>SEO</h3>
+                        <p>smooth engine optimisation</p>
+                    </div>
+
+
+                </div>
+
+            </div>
+            <div class="td">
+                <div class="topl">
+                    <div class="a">
+                        <img src="a.jpeg" alt="">
+                    </div>
+                    <div class="p1">
+                        <p><strong>SUPPORT</strong> <br>24hr</p>
+                    </div>
+                </div>
+                <div class="mid">
+                    <img src="cubeo-removebg-preview.png" alt="">
+
+                </div>
+                <div class="topr">
+                    <div class="p2">
+                        <p><strong>1000+</strong> <br>Happy clients</p>
+                    </div>
+                    <div class="b">
+                        <img src="b.jpeg" alt="">
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+
+        </div>
+        <div class="third">
+            <div class="tf">
+                <div class="tfa">
+                    <i class="bi bi-universal-access-circle"></i>
+                    <h3>FRIENDLY SUPPORT</h3>
+                    <P>With our dedicated support team,you'll <br>have 24/7 access to expert assistance</P>
+                </div>
+            </div>
+            <div class="ts">
+                <div class="tsa">
+                    <i class="bi bi-hand-thumbs-up-fill"></i>
+                    <h3>TRUSTED BY 300+ CLIENTS</h3>
+                    <P>Join our extensive router of satisfied<br>clients who have chosen us</P>
+
+                </div>
+            </div>
+            <div class="tt">
+                <div class="tta">
+                    <i class="bi bi-calendar3-week-fill"></i>
+                    <h3>PROFESSIONAL DESIGN</h3>
+                    <P>Transform your vision into stunning<br>visuals that captures your audience</P>
+                </div>
+            </div>
+
+        </div>
+        <div class="fourth">
+            <div class="lf">
+                <h2>FEATURES</h2>
+                <div class="l1">
+                    <h6><i class="bi bi-check-circle"></i>PERFORMANCE</h6>
+                </div>
+                <div class="l2">
+                    <P>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum velit repudiandae minima.
+                        Temporibus fuga ab sint praesentium eligendi accusamus tempora facer</P>
+                </div>
+                <div class="l3">
+                    <h6><i class="bi bi-check-circle"></i>SITE OPTIMIZATION</h6>
+                </div>
+                <div class="l4">
+                    <h6><i class="bi bi-check-circle"></i>KEYWORD RESEARCH</h6>
+                </div>
+                <div class="l5">
+                    <h6><i class="bi bi-check-circle"></i>ANALYTICS</h6>
+                </div>
+
+            </div>
+            <div class="ls">
+                <div class="lfi">
+                <img src="last2cu.jpeg" alt="">
+                </div>
+                <div class="lsi">
+                <img src="last1cu.jpeg" alt="">
+                </div>
+
+
+            </div>
+
+
+
+        </div>
+    </div>
+</body>
+
+</html>
